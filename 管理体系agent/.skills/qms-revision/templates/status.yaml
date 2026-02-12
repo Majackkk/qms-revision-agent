@@ -1,0 +1,252 @@
+# 修订状态文件模板
+# 文件位置: outputs/_revision_status.yaml
+
+# 项目元数据
+project:
+  name: "[组织名称]体系文件修订"
+  standard: "cnas-cl01"  # 使用的标准包ID
+  created: "YYYY-MM-DD"
+  last_updated: "YYYY-MM-DD"
+
+# 参数确认状态
+params:
+  mode: "core"  # core(25项)/full(55项)
+  confirmed: false
+  date: null
+  config_file: "config.yaml"
+
+# 任务包状态
+# status: pending(待修订) / in_progress(修订中) / completed(已完成)
+tasks:
+  task_6.2_人员:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_6.3_设施和环境条件:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_6.4_设备:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_6.5_计量溯源性:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_6.6_外部提供的产品和服务:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  # 第7章任务包
+  task_7.1_要求、标书和合同评审:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.2_方法的选择、验证和确认:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.3_抽样:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.4_检测或校准物品的处置:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.5_技术记录:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.6_测量不确定度的评定:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.7_确保结果有效性:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.8_报告结果:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.9_投诉:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.10_不符合工作:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_7.11_数据控制和信息管理:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  # 第8章任务包
+  task_8.2_管理体系文件:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.3_管理体系文件的控制:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.4_记录控制:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.5_应对风险和机遇的措施:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.6_改进:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.7_纠正措施:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.8_内部审核:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+  task_8.9_管理评审:
+    status: "pending"
+    files: []
+    audit:
+      date: null
+      result: null
+    completed_date: null
+
+# 待验证项
+pending_verification: []
+# 示例:
+# - id: "PV-001"
+#   description: "CX-19被多个程序引用，待task_7.10完成后验证"
+#   source_task: "task_6.2_人员"
+#   target_task: "task_7.10_不符合工作"
+#   status: "pending"
+#   created_date: "YYYY-MM-DD"
+
+# 审核历史
+audit_history: []
+# 示例:
+# - date: "YYYY-MM-DD"
+#   type: "incremental"
+#   scope: ["task_6.2_人员"]
+#   result: "passed"
+#   report: "_增量审核报告.md"
+
+# 验收状态
+acceptance:
+  mode: null  # full/staged
+  status: null  # passed/conditional/failed
+  date: null
+  scope: []
+  technical_check:
+    task_completeness: null
+    file_completeness: null
+    reference_integrity: null
+    pending_verification_cleared: null
+    audit_passed: null
+  business_check:
+    params_accuracy: null
+    responsibility_assignment: null
+    process_feasibility: null
+    form_applicability: null
+  report_file: null
+  history: []

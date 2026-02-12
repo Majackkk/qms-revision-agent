@@ -1,0 +1,79 @@
+# 管理体系修订 - 项目配置文件
+# 使用前请根据实际情况修改参数
+
+# ============================================
+# 基础配置
+# ============================================
+
+# 使用的标准包（必填）
+# 可选值: cnas-cl01, iso-9001, iatf-16949 等
+standard: "cnas-cl01"
+
+# 目录配置
+directories:
+  tasks: "./tasks"      # 任务包输入目录（只读）
+  outputs: "./outputs"  # 修订输出目录
+
+# ============================================
+# 组织参数（核心参数 - 25项）
+# ============================================
+
+organization:
+  # 基本信息
+  name: "[组织名称]"              # 组织全称
+  short_name: "[简称]"            # 组织简称
+  code: "RG-YF"                   # 组织代码（用于文件编号）
+  lab_name: "研发中心实验室"       # 实验室名称
+  
+  # 关键岗位
+  roles:
+    director: "主任"              # 最高管理者职务
+    quality_manager: "质量负责人"  # 质量负责人职务
+    technical_manager: "技术负责人" # 技术负责人职务
+    equipment_admin: "设备管理员"  # 设备管理员职务
+    sample_admin: "样品管理员"     # 样品管理员职务
+    supervisor: "监督员"          # 监督员职务
+
+  # 文件编号规则
+  numbering:
+    manual: "{{code}}-SC"                    # 质量手册
+    procedure: "{{code}}-CX-{{seq}}"         # 程序文件
+    form: "{{code}}-CX-{{proc}}-{{seq}}"     # 表单
+    record: "{{code}}-JL-{{year}}-{{seq}}"   # 记录
+
+# ============================================
+# 扩展参数（全局模式时确认 - 30项）
+# ============================================
+
+extended:
+  # 人员管理
+  personnel:
+    training_pass_score: 80           # 培训考核合格分数
+    supervision_frequency_new: "每周"  # 新人监督频次
+    supervision_frequency_normal: "每季度" # 熟练人员监督频次
+    
+  # 设备管理
+  equipment:
+    check_frequency_high: "3个月"     # 高频设备期间核查周期
+    check_frequency_normal: "6个月"   # 一般设备期间核查周期
+    calibration_advance_days: 30      # 校准提前提醒天数
+    
+  # 质量监控
+  quality_control:
+    pt_frequency: "每年至少1次"       # 能力验证频次
+    internal_qc_frequency: "每年至少1次" # 内部质控频次
+    
+  # 记录管理
+  records:
+    retention_period: 6               # 记录保存期限（年）
+    backup_frequency: "每周"          # 数据备份频次
+
+# ============================================
+# 运行时状态（自动维护，请勿手动修改）
+# ============================================
+
+runtime:
+  params_confirmed: false
+  params_mode: null  # core/full
+  last_task: null
+  session_id: null

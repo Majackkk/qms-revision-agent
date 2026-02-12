@@ -1,0 +1,297 @@
+# CNAS-CL01:2018 标准包元数据
+# 检测和校准实验室能力认可准则
+
+id: "cnas-cl01"
+name: "CNAS-CL01:2018"
+version: "2018"
+guidance: "CNAS-CL01-G001:2024"
+description: "检测和校准实验室能力认可准则"
+
+# 适用范围
+scope:
+  type: "laboratory"
+  industries: ["检测", "校准", "医学检验"]
+
+# 章节结构
+chapters:
+  - id: "4"
+    name: "通用要求"
+    clauses: ["4.1 公正性", "4.2 保密性"]
+  - id: "5"
+    name: "结构要求"
+    clauses: ["5.1-5.7"]
+  - id: "6"
+    name: "资源要求"
+    clauses: ["6.2 人员", "6.3 设施和环境", "6.4 设备", "6.5 计量溯源性", "6.6 外部提供的产品和服务"]
+  - id: "7"
+    name: "过程要求"
+    clauses: ["7.1-7.11"]
+  - id: "8"
+    name: "管理体系要求"
+    clauses: ["8.1-8.9"]
+
+# 任务包定义
+task_packages:
+  # 第6章 资源要求
+  - id: "6.2"
+    name: "人员"
+    outputs:
+      - type: "quality_manual"
+        name: "质量手册-6.2人员"
+      - type: "procedure"
+        name: "人员培训和管理程序"
+      - type: "procedure"
+        name: "人员监督控制程序"
+      - type: "forms"
+        count: 8
+
+  - id: "6.3"
+    name: "设施和环境条件"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "6.4"
+    name: "设备"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+        name: "仪器设备的控制管理程序"
+      - type: "procedure"
+        name: "仪器设备和标准物质期间核查程序"
+      - type: "procedure"
+        name: "标准物质管理程序"
+      - type: "forms"
+
+  - id: "6.5"
+    name: "计量溯源性"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "6.6"
+    name: "外部提供的产品和服务"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  # 第7章 过程要求
+  - id: "7.1"
+    name: "要求、标书和合同评审"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.2"
+    name: "方法的选择、验证和确认"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+        name: "检测方法的选择、验证和确认程序"
+      - type: "procedure"
+        name: "允许方法偏离控制程序"
+      - type: "forms"
+
+  - id: "7.3"
+    name: "抽样"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.4"
+    name: "检测或校准物品的处置"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.5"
+    name: "技术记录"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.6"
+    name: "测量不确定度的评定"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.7"
+    name: "确保结果有效性"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.8"
+    name: "报告结果"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.9"
+    name: "投诉"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.10"
+    name: "不符合工作"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "7.11"
+    name: "数据控制和信息管理"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  # 第8章 管理体系要求
+  - id: "8.2"
+    name: "管理体系文件"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.3"
+    name: "管理体系文件的控制"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.4"
+    name: "记录控制"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.5"
+    name: "应对风险和机遇的措施"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.6"
+    name: "改进"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.7"
+    name: "纠正措施"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.8"
+    name: "内部审核"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+  - id: "8.9"
+    name: "管理评审"
+    outputs:
+      - type: "quality_manual"
+      - type: "procedure"
+      - type: "forms"
+
+# 术语映射（禁用→正确）
+terminology:
+  forbidden:
+    - term: "分包"
+      correct: "外部提供的服务"
+      clause: "6.6"
+      reason: "6.6条统一为'外部提供的产品和服务'"
+    - term: "分包方"
+      correct: "外部服务提供者"
+      clause: "6.6"
+    - term: "预防措施"
+      correct: "应对风险和机遇的措施"
+      clause: "8.5"
+      reason: "基于风险的思维替代预防措施"
+    - term: "测量溯源性"
+      correct: "计量溯源性"
+      clause: "6.5"
+
+# 红线清单
+red_lines:
+  - clause: "G001 5.5"
+    description: "实验室应有固定的、满足要求的工作场所"
+    consequence: "不予认可"
+  - clause: "G001 5.6"
+    description: "最高管理者、技术负责人、质量负责人不得相互兼任"
+    consequence: "严重不符合"
+  - clause: "G001 6.2.2 a)"
+    description: "实验室人员不得在其他实验室兼职"
+    consequence: "严重不符合"
+  - clause: "G001 6.2.6"
+    description: "监督员不得少于1人，覆盖全部授权签字领域"
+    consequence: "不符合"
+  - clause: "G001 6.3.1"
+    description: "临时借用其他机构设施不予认可"
+    consequence: "不予认可"
+  - clause: "G001 6.4.1 a)"
+    description: "禁止临时借用设备申请认可"
+    consequence: "不予认可"
+  - clause: "G001 7.3.1"
+    description: "仅进行抽样而不从事后续检测不予认可"
+    consequence: "不予认可"
+  - clause: "G001 7.7.1"
+    description: "每个检测项目每年至少1次内部质控"
+    consequence: "不符合"
+  - clause: "G001 7.8.1.1"
+    description: "禁止随意拆分报告"
+    consequence: "严重不符合"
+  - clause: "G001 8.4.2"
+    description: "原始记录保存至少6年"
+    consequence: "不符合"
+  - clause: "G001 8.7.1"
+    description: "PT不满意强制触发纠正措施"
+    consequence: "严重不符合"
+  - clause: "G001 8.8.1"
+    description: "内审员不得少于2人，不得审核自己的工作"
+    consequence: "不符合"
+
+# 核心参数（25项）
+parameters:
+  core:
+    - id: "org_name"
+      name: "组织名称"
+      required: true
+    - id: "lab_name"
+      name: "实验室名称"
+      required: true
+    - id: "org_code"
+      name: "组织代码"
+      required: true
+      example: "RG-YF"
+    - id: "director_title"
+      name: "最高管理者职务"
+      default: "主任"
+    - id: "quality_manager"
+      name: "质量负责人职务"
+      default: "质量负责人"
+    - id: "technical_manager"
+      name: "技术负责人职务"
+      default: "技术负责人"

@@ -1,0 +1,24 @@
+{
+  "name": "QMS Session Recovery",
+  "description": "质量体系修订会话恢复钩子 - 在会话开始时自动检测并恢复修订进度",
+  "version": "1.0.0",
+  "triggers": [
+    {
+      "event": "on_session_start",
+      "conditions": {
+        "keywords": ["体系", "修订", "继续", "CNAS", "ISO", "质量"]
+      }
+    }
+  ],
+  "actions": [
+    {
+      "type": "send_message",
+      "message": "检查 outputs/_revision_status.yaml 是否存在。如存在，读取并向用户汇报修订进度，包括：已完成任务包、待验证项、推荐下一步。如不存在，询问用户是否开始新的修订项目。"
+    }
+  ],
+  "notes": [
+    "此钩子确保用户不会丢失修订进度",
+    "自动恢复上下文，减少重复沟通",
+    "配合 qms-output-guard.md 中的会话恢复协议使用"
+  ]
+}
